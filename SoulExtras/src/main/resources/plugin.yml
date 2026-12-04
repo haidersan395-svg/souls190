@@ -1,0 +1,15 @@
+name: SoulExtras
+version: 1.1.0
+main: com.example.soulextras.SoulExtras
+api-version: '1.21'
+author: _Nitozs0
+description: Soul Heart item + player head lock (works with SoulRevive)
+commands:
+  soulheart:
+    description: Give the Soul Heart item
+    usage: /soulheart give [player] [amount]
+    permission: soulextras.admin
+permissions:
+  soulextras.admin:
+    description: Allows /soulheart give
+    default: op

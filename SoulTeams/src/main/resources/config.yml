@@ -1,0 +1,11 @@
+# What happens when a TEAMMATE helps revive a dead team member
+# (a teammate threw the head or the offering onto the Soul Fire):
+#   DOUBLE_COST - needs cost-multiplier x the normal offering (2 Heavy Cores / 2 Netherite Blocks)
+#   BLOCKED     - teammates cannot revive each other at all
+#   ALLOWED     - no change
+teammate-revive-mode: DOUBLE_COST
+cost-multiplier: 2
+
+# 0 = unlimited members
+max-team-size: 0
+invite-timeout-seconds: 60

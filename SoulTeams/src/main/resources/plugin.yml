@@ -1,0 +1,15 @@
+name: SoulTeams
+version: 1.1.0
+main: com.example.soulteams.SoulTeams
+api-version: '1.21'
+author: _Nitozs0
+description: Team system linked to SoulRevive
+depend: [SoulRevive]
+commands:
+  team:
+    description: Team commands
+    usage: /team <create|invite|accept|leave|disband|kick|info|list|disable|enable>
+permissions:
+  soulteams.admin:
+    description: Allows /team disable and /team enable
+    default: op
